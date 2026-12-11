@@ -550,6 +550,23 @@ document.addEventListener("DOMContentLoaded", () => {
     else if (e.key === "ArrowRight") selectShot(activeShot + 1);
   });
 
+  // 5c. Program Nasıl Kullanılır? (5 Sekmeli Rehber)
+  const guideTabs = document.querySelectorAll("#guideTabs .guide-tab");
+  const guidePanels = document.querySelectorAll(".guide-panel");
+  guideTabs.forEach((tabBtn) => {
+    tabBtn.addEventListener("click", () => {
+      const target = tabBtn.dataset.guide;
+      guideTabs.forEach((b) => {
+        const active = b.dataset.guide === target;
+        b.classList.toggle("active", active);
+        b.setAttribute("aria-selected", String(active));
+      });
+      guidePanels.forEach((p) => {
+        p.classList.toggle("active", p.dataset.guidePanel === target);
+      });
+    });
+  });
+
   // 6. SSS Akordeon
   document.querySelectorAll(".faq-q").forEach((qBtn) => {
     qBtn.addEventListener("click", () => {

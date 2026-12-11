@@ -54,7 +54,7 @@
         <a href="#ozellikler">Özellikler</a>
         <a href="#ekranlar">Ekran Görüntüleri</a>
         <a href="#studyo">Etiket Stüdyosu</a>
-        <a href="#kurulum">Nasıl Çalışır?</a>
+        <a href="#kurulum">Nasıl Kullanılır?</a>
         <a href="#paketler">Paketler</a>
         <a href="#sss">SSS</a>
       </nav>
@@ -72,7 +72,7 @@
       <a href="#ozellikler">Özellikler</a>
       <a href="#ekranlar">Ekran Görüntüleri</a>
       <a href="#studyo">Canlı Etiket Stüdyosu</a>
-      <a href="#kurulum">Nasıl Çalışır?</a>
+      <a href="#kurulum">Nasıl Yüklenir &amp; Kullanılır?</a>
       <a href="#karsilastirma">Neden Zeybek?</a>
       <a href="#paketler">Lisans Paketleri</a>
       <a href="#sss">Sıkça Sorulan Sorular</a>
@@ -466,40 +466,207 @@
   </section>
 
   <!-- ======================================================================
-       3-STEP WORKFLOW
+       ZIP INSTALLATION & INTERACTIVE USAGE GUIDE
        ====================================================================== -->
   <section id="kurulum" class="section">
     <div class="container">
       <div class="section-head reveal">
-        <div class="badge-pill">🚀 3 DAKİKADA HAZIR</div>
-        <h2>Eczanenizde Kurulum ve Günlük Kullanım</h2>
-        <p>Karmaşık veritabanı sunucusu, sürücü ayarı veya ek tarayıcı eklentisi gerektirmez.</p>
+        <div class="badge-pill">📘 KURULUM &amp; KULLANIM KILAVUZU</div>
+        <h2>Nasıl Yüklenir ve Nasıl Kullanılır?</h2>
+        <p>Kurulum sihirbazı, SQL sunucusu veya tarayıcı eklentisi yok — <code>.zip</code> dosyasını klasöre çıkarıp 3 dakikada etiket basmaya başlayın.</p>
       </div>
 
-      <div class="steps-grid">
-        <div class="step-card reveal">
+      <!-- BÖLÜM 1: .ZIP İLE 4 ADIMDA KURULUM -->
+      <div class="guide-subhead reveal">
+        <h3>📦 1. Program Nasıl Yüklenir? (.zip Kurulumu)</h3>
+        <span class="mono guide-sub-badge">WINDOWS 10 &amp; 11 • TAŞINABİLİR</span>
+      </div>
+
+      <div class="install-grid reveal">
+        <div class="step-card">
           <div class="step-num">1</div>
-          <h3>Tek Dosyayı Açın &amp; Yazıcıyı Seçin</h3>
+          <h3>.zip Dosyasını Klasöre Çıkarın</h3>
           <p>
-            Terminal PC'de USB termal yazıcınızı seçin. Eczanedeki diğer bilgisayarlarda ise
-            <strong>🔎 Ağda Otomatik Bul</strong> diyerek 10 saniyede kalıcı olarak bağlayın.
+            İndirdiğiniz <code>ZeybekBarkodPro_v2.13.zip</code> dosyasına sağ tıklayıp
+            <strong>"Tümünü Ayıkla..."</strong> (veya WinRAR / 7-Zip → <em>Klasöre Çıkar</em>) deyin ve
+            örneğin <code>C:\ZeybekBarkod</code> gibi sabit bir klasöre çıkartın.
           </p>
         </div>
-        <div class="step-card reveal">
+
+        <div class="step-card">
           <div class="step-num">2</div>
-          <h3>Medula / Botanik'te Reçeteyi Açın</h3>
+          <h3>zeybekpro_v2.13.exe'yi Çalıştırın</h3>
           <p>
-            Reçete açıldığı anda Hasta Adı, İlaçlar, gerçek Doz/Periyot, Etkileşimler ve Hasta Ödenecek Tutarı
-            otomatik hazırlanır — başka sayfalara geçseniz bile karışmaz.
+            Çıkardığınız klasördeki <strong><code>zeybekpro_v2.13.exe</code></strong> dosyasına çift tıklayın.
+            Windows güvenlik (SmartScreen) uyarısı gelirse <strong>"Ek bilgi → Yine de çalıştır"</strong>
+            seçeneğine tıklamanız yeterlidir.
           </p>
         </div>
-        <div class="step-card reveal">
+
+        <div class="step-card">
           <div class="step-num">3</div>
-          <h3>Tek Tıkla veya F2 / F9 / F10 ile Basın</h3>
+          <h3>Yazıcınızı Seçin (USB veya Ağ)</h3>
           <p>
-            Köşedeki kompakt HUD çubuğundan <strong>🖨️ YAZDIR</strong> ile tüm ilaçları, <strong>🛍️ Poşet</strong> ile
-            tutar fişini, <strong>F10</strong> ile cezaevi etiketlerini anında yazdırın.
+            Sol menüden <strong>⚙ AYARLAR</strong>'a girip 60×40mm termal yazıcınızı seçin ve
+            <strong>🧪 Test Etiketi Yazdır</strong> deyin. 2. bilgisayarda ise sürücü kurmadan
+            <strong>🔎 Ağda Otomatik Bul → ➕ Ekle</strong> ile bağlanın.
           </p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-num">4</div>
+          <h3>Lisansı Aktifleştirin &amp; Başlayın</h3>
+          <p>
+            İlk açılışta görünen <strong>Cihaz Kodu (<code>ZBK-...</code>)</strong> bilgisini WhatsApp'tan
+            paylaşın, 7 günlük deneme veya paket anahtarınız anında tanımlansın. İsterseniz
+            <em>Windows açılışında otomatik başlat</em> seçeneğini açabilirsiniz.
+          </p>
+        </div>
+      </div>
+
+      <div class="zip-tip reveal">
+        <span class="zip-tip-icon" aria-hidden="true">💡</span>
+        <div>
+          <strong>Önemli Kurulum İpucu:</strong> Programı sıkıştırılmış <code>.zip</code> dosyasının içinden doğrudan
+          çalıştırmayın; mutlaka <strong>klasöre çıkardıktan sonra</strong> açın. Klasör içindeki
+          <code>zeybek_veritabani_v2.csv</code> dosyası (35.300+ ilaç) <code>.exe</code> ile yan yana durmalıdır.
+          Ayarlarınız hem bu klasöre hem de <code>%APPDATA%</code> yedeğine otomatik kaydedilir.
+        </div>
+      </div>
+
+      <!-- BÖLÜM 2: 5 SEKMELİ İNTERAKTİF KULLANIM REHBERİ -->
+      <div class="guide-subhead reveal" style="margin-top: 42px;">
+        <h3>🧭 2. Program Nasıl Kullanılır? (Adım Adım Modül Rehberi)</h3>
+        <span class="mono guide-sub-badge">5 TEMEL İŞ AKIŞI</span>
+      </div>
+
+      <div class="guide-box reveal">
+        <div id="guideTabs" class="guide-tabs" role="tablist" aria-label="Program kullanım rehberi sekmeleri">
+          <button type="button" class="guide-tab active" data-guide="medula" role="tab" aria-selected="true">⚡ Medula / Botanik</button>
+          <button type="button" class="guide-tab" data-guide="elden" role="tab" aria-selected="false">💊 Elden Satış</button>
+          <button type="button" class="guide-tab" data-guide="poset" role="tab" aria-selected="false">🛍️ Poşet Fişi (F9)</button>
+          <button type="button" class="guide-tab" data-guide="cezaevi" role="tab" aria-selected="false">🏛️ Cezaevi &amp; Excel (F10)</button>
+          <button type="button" class="guide-tab" data-guide="ag" role="tab" aria-selected="false">🌐 Ağ Yazıcısı (2. PC)</button>
+        </div>
+
+        <div class="guide-panels">
+          <div class="guide-panel active" data-guide-panel="medula">
+            <div class="guide-panel-grid">
+              <div>
+                <h4>⚡ Botanik EOS &amp; Medula'dan Tek Tıkla Etiket Basma</h4>
+                <ol class="guide-steps">
+                  <li><strong>Medula'da reçeteyi açın:</strong> Program arka planda yalnızca gerçek Medula reçete ekranını algılar; Hasta Adı, tüm ilaçlar, gerçek <em>Adet / Periyot / Doz</em> (<code>8x1</code>, <code>0,5</code>, Haftada/Ayda) ve <strong>Hasta Ödenecek Tutarı</strong> otomatik kuyruğa alır.</li>
+                  <li><strong>Kompakt HUD üzerinden kontrol edin:</strong> Ekranın köşesindeki 80px küçük çubukta hasta adı ve ilaç sayısı anında güncellenir; Medula ekranını kapatmaz.</li>
+                  <li><strong>Tek tıkla basın:</strong> HUD'daki yeşil <strong>🖨️ YAZDIR</strong> butonuna (veya ana ekranda <code>F2</code>'ye) bastığınızda tüm ilaç etiketleri penceresiz olarak &lt;100ms içinde basılır.</li>
+                  <li><strong>Etkileşim &amp; Çapraz Satış:</strong> Başlıkta <code>⚠️</code> (etkileşim) veya <code>💡</code> (çapraz satış) simgesi görünürse <code>▾</code> tuşuyla detayları açıp önerilen ürünü tek tıkla kuyruğa ekleyebilirsiniz.</li>
+                </ol>
+              </div>
+              <aside class="guide-side-tip">
+                <div class="guide-side-title">🎯 Banko İpuçları</div>
+                <ul>
+                  <li>Başka web sayfası, ecza deposu veya İlaç Bilgisi ekranına geçtiğinizde program yanlış ilaç okumaz.</li>
+                  <li>Bip sesi istemiyorsanız HUD başlığındaki <strong>🔇</strong> simgesine tek tıkla anında susturabilirsiniz.</li>
+                  <li>Elle yeniden okutmak isterseniz <code>F8</code> veya <strong>⚡ Medula</strong> butonuna basın.</li>
+                </ul>
+              </aside>
+            </div>
+          </div>
+
+          <div class="guide-panel" data-guide-panel="elden">
+            <div class="guide-panel-grid">
+              <div>
+                <h4>💊 Elden Satışta Barkod Okutma &amp; Hızlı Doz Ayarı</h4>
+                <ol class="guide-steps">
+                  <li><strong>İsterseniz önce dozu seçin:</strong> Tablonun hemen üstündeki <em>Elden Satış Hızlı Doz</em> şeridinden (<code>1x1(S)</code>, <code>2x1</code>, <code>3x1</code>, <code>Yarım</code>, <code>TOK/AÇ/HARİCEN</code>) dozu seçin — ardışık okutmalarda <em>Dozu Sabitle</em> kutusunu işaretleyebilirsiniz.</li>
+                  <li><strong>İlaç barkodunu okutun:</strong> Barkod okuyucuyla okuttuğunuzda 35.300+ veritabanından ilaç adı, kategorisi ve kullanım uyarısı anında dolar ve kuyruğa eklenir.</li>
+                  <li><strong>Kuyrukta canlı düzeltin:</strong> Ekli ilacın üzerine tıklayıp (veya sağ tıklayıp) dozunu, kutu adedini ya da aç/tok bilgisini tek tıkla değiştirin; bitiş tarihi otomatik yenilenir.</li>
+                  <li><strong>Yazdırın:</strong> <code>F2</code> ile tüm kuyruğu veya <strong>🖨️ Tek Etiket</strong> ile sadece ekrandaki ilacı hemen basın.</li>
+                </ol>
+              </div>
+              <aside class="guide-side-tip">
+                <div class="guide-side-title">👵 Yaşlı Modu &amp; Serbest Etiket</div>
+                <ul>
+                  <li>Üst çubuktaki <strong>👵 Yaşlı Modu</strong> kutucuğunu açtığınızda etiket metni büyük puntolu ve yüksek kontrastlı basılır.</li>
+                  <li>Özel tarif veya not için üst çubuktan <strong>📝 Serbest</strong> butonunu kullanabilirsiniz.</li>
+                </ul>
+              </aside>
+            </div>
+          </div>
+
+          <div class="guide-panel" data-guide-panel="poset">
+            <div class="guide-panel-grid">
+              <div>
+                <h4>🛍️ Barkodsuz Hasta Poşet &amp; Tutar Fişi Basma (F9)</h4>
+                <ol class="guide-steps">
+                  <li><strong>Pencereyi açın:</strong> Klavyeden <code>F9</code> tuşuna, sol menüden <strong>🛍 POŞET / TUTAR</strong> sekmesine veya yüzen HUD'daki <strong>🛍️ Poşet</strong> butonuna tıklayın.</li>
+                  <li><strong>Sade Mod (Barkodsuz):</strong> İlaç barkodu okutmadan sadece <em>Hasta Adı</em> ve <em>Toplam (TL)</em> yazın — isterseniz başlığı <strong>SONRA TESLİM</strong> veya <strong>EMANET FİŞİ</strong> yapın.</li>
+                  <li><strong>Detaylı Medula Dökümü:</strong> Reçete Medula'dan çekildiyse <em>Hastanın eczaneye ödemesi gereken toplam tutar</em> ve katılım payı kalemleri (Muayene / Reçete / İlaç / Fiyat Farkı) otomatik dolu gelir.</li>
+                  <li><strong>Anında basın:</strong> <code>Enter</code> veya <strong>🖨️ POŞET / TUTAR FİŞİNİ HEMEN YAZDIR</strong> ile 60×40mm poşet etiketini çıkarın.</li>
+                </ol>
+              </div>
+              <aside class="guide-side-tip">
+                <div class="guide-side-title">💰 Doğru Hasta Tutarı</div>
+                <ul>
+                  <li>Program SGK'nın ödediği tutarı değil, Medula altındaki <strong>Hastanın eczaneye ödemesi gereken toplam tutar</strong> satırını baz alır.</li>
+                  <li>Tek tıkla <strong>🧹 Sade Mod</strong> butonuna basarak döküm satırlarını temizleyip dev puntolu tutar fişine geçebilirsiniz.</li>
+                </ul>
+              </aside>
+            </div>
+          </div>
+
+          <div class="guide-panel" data-guide-panel="cezaevi">
+            <div class="guide-panel-grid">
+              <div>
+                <h4>🏛️ Cezaevi Etiketi &amp; Toplu Excel / CSV Yazdırma (F10)</h4>
+                <ol class="guide-steps">
+                  <li><strong>Cezaevi sekmesini açın:</strong> Sol menüden <strong>🏛 CEZAEVİ ETİKETİ</strong>'ne tıklayın veya klavyeden <code>F10</code>'a basın.</li>
+                  <li><strong>Tekli veya hızlı seri giriş:</strong> Kurum adını bir kez yazın (kalıcı kaydedilir). Hasta Adı, Koğuş/Blok (boş bırakırsanız sade tarihli etiket basar), Adet ve Ek Not girip <code>Enter</code> ile alt tabloya ekleyin.</li>
+                  <li><strong>Excel / CSV'den toplu aktarın:</strong> <strong>📄 Örnek Şablon</strong> ile hazır şablonu indirin, Excel'de hastaları doldurun ve <strong>📥 Excel / CSV Yükle</strong> ile yüzlerce hastayı eklentisiz olarak tabloya alın.</li>
+                  <li><strong>Tek seferde basın:</strong> <strong>🖨️ CEZAEVİ ETİKETİ YAZDIR</strong> butonu tablodaki tüm hastaların 60×40mm etiketlerini sırayla yazdırır.</li>
+                </ol>
+              </div>
+              <aside class="guide-side-tip">
+                <div class="guide-side-title">⚡ Aktif Medula Hastasını Al</div>
+                <ul>
+                  <li>Sağ üstteki <strong>⚡ Aktif Medula Hastasını Al</strong> butonu açık reçetedeki hastayı ve toplam kutu sayısını tek tıkla forma doldurur.</li>
+                  <li>Tablodaki satıra tıklayıp canlı önizleyebilir, çift tıklayıp düzenleyebilirsiniz.</li>
+                </ul>
+              </aside>
+            </div>
+          </div>
+
+          <div class="guide-panel" data-guide-panel="ag">
+            <div class="guide-panel-grid">
+              <div>
+                <h4>🌐 Eczanedeki 2. ve 3. Bilgisayardan Ağ Yazıcısına Basma</h4>
+                <ol class="guide-steps">
+                  <li><strong>Terminal PC'de (yazıcının bağlı olduğu PC):</strong> Zeybek Pro açık olduğunda <strong>Ağ Yazıcı Sunucusu (Port 17575)</strong> otomatik olarak çalışır.</li>
+                  <li><strong>İkinci bilgisayarda Ayarlar'ı açın:</strong> Sol menüden <strong>⚙ AYARLAR → 🌐 Ağdaki Yazıcıya Bağlan</strong> bölümüne inin.</li>
+                  <li><strong>Otomatik bulun &amp; kaydedin:</strong> IP yazmanıza bile gerek kalmadan <strong>🔎 Ağda Otomatik Bul</strong>'a tıklayın, çıkan listeden termal yazıcıyı seçip <strong>➕ Ekle &amp; Varsayılan Yap</strong> deyin.</li>
+                  <li><strong>Bir daha ayar yapmayın:</strong> Ertesi sabah modem/bilgisayar kapanıp terminal PC'nin IP adresi değişse bile program yeni IP'yi otomatik bulup etiketlerinizi kesintisiz basar.</li>
+                </ol>
+              </div>
+              <aside class="guide-side-tip">
+                <div class="guide-side-title">🛡️ Sürücü Hatası Yok</div>
+                <ul>
+                  <li>Windows ağ yazıcısı sürücü ve <code>0x0000011b</code> paylaşım hatalarına takılmaz.</li>
+                  <li>Her iki bilgisayarda da güncel <code>v2.13 Pro</code> açık olması otomatik IP kurtarma için yeterlidir.</li>
+                </ul>
+              </aside>
+            </div>
+          </div>
+        </div>
+
+        <!-- HIZLI KLAVYE KISAYOLLARI -->
+        <div class="shortcut-strip">
+          <span class="shortcut-heading">⌨️ Hızlı Kısayollar:</span>
+          <div class="shortcut-list">
+            <span class="kbd-chip"><kbd>F2</kbd> Tüm Kuyruğu Yazdır</span>
+            <span class="kbd-chip"><kbd>F8</kbd> Medula'dan Çek</span>
+            <span class="kbd-chip"><kbd>F9</kbd> Poşet / Tutar Fişi</span>
+            <span class="kbd-chip"><kbd>F10</kbd> Cezaevi Etiketi</span>
+            <span class="kbd-chip"><kbd>Enter</kbd> Barkod / Hafızaya Ekle</span>
+          </div>
         </div>
       </div>
     </div>
@@ -763,6 +930,7 @@
         <a href="#ozellikler">Özellikler</a>
         <a href="#ekranlar">Ekran Görüntüleri</a>
         <a href="#studyo">Etiket Stüdyosu</a>
+        <a href="#kurulum">Nasıl Kullanılır?</a>
         <a href="#paketler">Paketler</a>
         <a href="#sss">SSS</a>
         <a data-wa-msg="Merhaba, Zeybek Eczane İlaç Barkod Pro hakkında bilgi almak istiyorum.">WhatsApp Destek</a>
