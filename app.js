@@ -577,7 +577,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // 7. Yumuşak Scroll Reveal
+  // 7. Yumuşak Scroll Reveal (Mobilde uzun bölümlerin asla gizli kalmaması için düşük eşik + güvenlik yedeği)
   if ("IntersectionObserver" in window) {
     const io = new IntersectionObserver(
       (entries) => {
@@ -588,9 +588,12 @@ document.addEventListener("DOMContentLoaded", () => {
           }
         });
       },
-      { threshold: 0.12 }
+      { threshold: 0.01, rootMargin: "0px 0px 100px 0px" }
     );
     document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+    setTimeout(() => {
+      document.querySelectorAll(".reveal:not(.visible)").forEach((el) => el.classList.add("visible"));
+    }, 1500);
   } else {
     document.querySelectorAll(".reveal").forEach((el) => el.classList.add("visible"));
   }
