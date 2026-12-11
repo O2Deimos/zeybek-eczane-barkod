@@ -1,6 +1,6 @@
 /* ==========================================================================
-   Zeybek Eczane İlaç Barkod & Medula OS (v2.13 Pro) — Tanıtım Web Sitesi
-   Cloudflare Pages için sıfır-bağımlılıklı, yüksek hızlı responsive tasarım.
+   Zeybek Eczane İlaç Barkod & Medula OS (v2.14 Pro) — Tanıtım Web Sitesi
+   Sıfır-bağımlılıklı, yüksek hızlı responsive tasarım.
    ========================================================================== */
 
 :root {
@@ -1688,6 +1688,80 @@ select {
 }
 
 /* ==========================================================================
+   CHANGELOG / SÜRÜM NOTLARI
+   ========================================================================== */
+.changelog-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.changelog-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.changelog-card.latest {
+  border-color: var(--cyan);
+  background: linear-gradient(180deg, rgba(34, 211, 238, 0.08), var(--bg-card) 58%);
+  box-shadow: var(--shadow-md);
+}
+
+.changelog-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.changelog-ver {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  background: var(--bg-soft);
+  border: 1px solid var(--border-strong);
+  color: var(--cyan);
+}
+
+.changelog-card.latest .changelog-ver {
+  background: rgba(34, 211, 238, 0.16);
+  border-color: rgba(34, 211, 238, 0.45);
+}
+
+.changelog-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--emerald);
+  letter-spacing: 0.03em;
+}
+
+.changelog-card h3 {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 800;
+}
+
+.changelog-list {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--text-muted);
+  font-size: 0.87rem;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* ==========================================================================
    CTA BANNER & FOOTER
    ========================================================================== */
 .cta-banner {
@@ -1825,6 +1899,7 @@ select {
   .steps-grid,
   .pricing-grid,
   .install-grid,
+  .changelog-grid,
   .field-grid,
   .gallery-thumbs {
     grid-template-columns: 1fr;
