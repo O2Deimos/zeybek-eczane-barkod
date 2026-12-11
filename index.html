@@ -52,10 +52,10 @@
 
       <nav class="nav-links" aria-label="Ana menü">
         <a href="#ozellikler">Özellikler</a>
-        <a href="#studyo">Canlı Etiket Stüdyosu</a>
+        <a href="#ekranlar">Ekran Görüntüleri</a>
+        <a href="#studyo">Etiket Stüdyosu</a>
         <a href="#kurulum">Nasıl Çalışır?</a>
-        <a href="#karsilastirma">Neden Zeybek?</a>
-        <a href="#paketler">Lisans Paketleri</a>
+        <a href="#paketler">Paketler</a>
         <a href="#sss">SSS</a>
       </nav>
 
@@ -70,6 +70,7 @@
 
     <div id="mobileDrawer" class="mobile-drawer">
       <a href="#ozellikler">Özellikler</a>
+      <a href="#ekranlar">Ekran Görüntüleri</a>
       <a href="#studyo">Canlı Etiket Stüdyosu</a>
       <a href="#kurulum">Nasıl Çalışır?</a>
       <a href="#karsilastirma">Neden Zeybek?</a>
@@ -317,9 +318,78 @@
   </section>
 
   <!-- ======================================================================
+       REAL APPLICATION SCREENSHOTS GALLERY + LIGHTBOX
+       ====================================================================== -->
+  <section id="ekranlar" class="section section-alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="badge-pill">🖥️ GERÇEK UYGULAMA EKRANLARI (v2.13 PRO)</div>
+        <h2>Programın Gerçek Arayüzünü Yakından İnceleyin</h2>
+        <p>Düşük çözünürlüklü eczane ekranlarında dahi kırpılmayan modern koyu/açık arayüz, canlı 60×40mm önizleme ve kompakt HUD. Büyütmek için ekran görüntüsüne tıklayın.</p>
+      </div>
+
+      <div class="gallery-wrap reveal">
+        <div class="gallery-stage">
+          <div class="gallery-stage-head">
+            <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span id="galleryStageBadge" class="mono">ZEYBEK ECZANE İLAÇ BARKOD // v2.13 PRO — ANA REÇETE EKRANI</span>
+            <button id="galleryZoomBtn" type="button" class="btn btn-secondary btn-sm">🔍 Tam Ekran Büyüt</button>
+          </div>
+
+          <div class="gallery-media-box">
+            <button id="galleryPrevBtn" type="button" class="gallery-arrow prev" aria-label="Önceki ekran görüntüsü">‹</button>
+            <img
+              id="galleryMainImg"
+              src="./ekran-recete.jpg"
+              alt="Zeybek Eczane İlaç Barkod v2.13 Pro Ana Reçete Ekranı, Canlı 60x40mm Hologram Önizleme ve Kompakt HUD"
+              width="1024"
+              height="610"
+            >
+            <button id="galleryNextBtn" type="button" class="gallery-arrow next" aria-label="Sonraki ekran görüntüsü">›</button>
+          </div>
+
+          <div class="gallery-caption-bar">
+            <div>
+              <h3 id="galleryTitle">Ana Reçete, Elden Satış Hızlı Doz &amp; Kompakt HUD</h3>
+              <p id="galleryDesc">Sol menüden tek tıkla tüm etiket türlerine geçiş, sağda canlı 60×40mm sarı termal önizleme, altta elden satış hızlı doz şeridi ve ekranı kaplamayan 80px kompakt yüzen HUD widget.</p>
+            </div>
+            <span id="galleryCounter" class="mono gallery-counter">1 / 3</span>
+          </div>
+        </div>
+
+        <div id="galleryThumbs" class="gallery-thumbs" role="tablist" aria-label="Program ekran görüntüleri">
+          <button type="button" class="gallery-thumb active" data-shot="0">
+            <img src="./ekran-recete.jpg" alt="Ana Reçete ve Kompakt HUD Ekranı" loading="lazy" width="1024" height="610">
+            <div class="thumb-meta">
+              <strong>💊 Ana Reçete &amp; Kompakt HUD</strong>
+              <span>Hızlı doz şeridi, canlı önizleme &amp; 80px HUD</span>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-thumb" data-shot="1">
+            <img src="./ekran-cezaevi.jpg" alt="Cezaevi Hasta İlaç Etiketi ve Toplu Yazdırma Ekranı" loading="lazy" width="1024" height="610">
+            <div class="thumb-meta">
+              <strong>🏛️ Cezaevi Toplu Baskı (F10)</strong>
+              <span>Koğuş/kurum önizleme &amp; Excel/CSV yükleme</span>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-thumb" data-shot="2">
+            <img src="./ekran-poset.jpg" alt="Barkodsuz Hasta Poşet ve Tutar Fişi Penceresi" loading="lazy" width="1024" height="610">
+            <div class="thumb-meta">
+              <strong>🛍️ Barkodsuz Poşet Fişi (F9)</strong>
+              <span>Sade veya katılım payı dökümlü tutar fişi</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
        INTERACTIVE 60x40MM LABEL STUDIO
        ====================================================================== -->
-  <section id="studyo" class="section section-alt">
+  <section id="studyo" class="section">
     <div class="container">
       <div class="section-head reveal">
         <div class="badge-pill">🧪 CANLI DENEYİM</div>
@@ -691,6 +761,7 @@
       </div>
       <div class="footer-links">
         <a href="#ozellikler">Özellikler</a>
+        <a href="#ekranlar">Ekran Görüntüleri</a>
         <a href="#studyo">Etiket Stüdyosu</a>
         <a href="#paketler">Paketler</a>
         <a href="#sss">SSS</a>
@@ -698,6 +769,17 @@
       </div>
     </div>
   </footer>
+
+  <!-- TAM EKRAN LIGHTBOX -->
+  <div id="lightboxModal" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Ekran görüntüsü önizleme">
+    <button id="lightboxClose" type="button" class="lightbox-close" aria-label="Kapat">✕</button>
+    <button id="lightboxPrev" type="button" class="gallery-arrow prev" aria-label="Önceki">‹</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="./ekran-recete.jpg" alt="">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button id="lightboxNext" type="button" class="gallery-arrow next" aria-label="Sonraki">›</button>
+  </div>
 
   <script src="./app.js"></script>
 </body>

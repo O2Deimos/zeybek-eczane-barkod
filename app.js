@@ -458,6 +458,98 @@ document.addEventListener("DOMContentLoaded", () => {
 
   applyStudioDefaults("tarif");
 
+  // 5b. Gerçek Program Ekran Görüntüleri Galerisi + Tam Ekran Lightbox
+  const GALLERY_SHOTS = [
+    {
+      src: "./ekran-recete.jpg",
+      badge: "ZEYBEK ECZANE İLAÇ BARKOD // v2.13 PRO — ANA REÇETE EKRANI",
+      title: "Ana Reçete, Elden Satış Hızlı Doz & Kompakt HUD",
+      desc: "Sol menüden tek tıkla tüm etiket türlerine geçiş, sağda canlı 60×40mm sarı termal önizleme, altta elden satış hızlı doz şeridi ve ekranı kaplamayan 80px kompakt yüzen HUD widget.",
+      alt: "Zeybek Eczane İlaç Barkod v2.13 Pro Ana Reçete Ekranı ve Kompakt HUD",
+    },
+    {
+      src: "./ekran-cezaevi.jpg",
+      badge: "ZEYBEK ECZANE İLAÇ BARKOD // v2.13 PRO — CEZAEVİ ETİKETİ (F10)",
+      title: "Cezaevi Hasta İlaç Etiketi & Toplu Yazdırma Merkezi (F10)",
+      desc: "Kurum adı, koğuş/blok, kopya adedi, canlı 60×40mm cezaevi etiketi önizlemesi, görünür toplu yazdırma tablosu ve harici eklentisiz .xlsx / .csv toplu hasta yükleme.",
+      alt: "Zeybek Eczane İlaç Barkod v2.13 Pro Cezaevi Etiketi ve Excel Toplu Baskı Ekranı",
+    },
+    {
+      src: "./ekran-poset.jpg",
+      badge: "ZEYBEK ECZANE İLAÇ BARKOD // v2.13 PRO — POŞET / TUTAR FİŞİ (F9)",
+      title: "Barkodsuz Hasta Poşet / Tutar Fişi Penceresi (F9)",
+      desc: "İlaç barkodu okutmadan sadece Hasta Adı + Ödenecek Tutar ile sade veya Medula katılım payı dökümlü (Muayene / Reçete / İlaç / Fiyat Farkı) 60×40mm poşet etiketi basar.",
+      alt: "Zeybek Eczane İlaç Barkod v2.13 Pro Barkodsuz Poşet ve Tutar Fişi Penceresi",
+    },
+  ];
+
+  const gImg = document.getElementById("galleryMainImg");
+  const gBadge = document.getElementById("galleryStageBadge");
+  const gTitle = document.getElementById("galleryTitle");
+  const gDesc = document.getElementById("galleryDesc");
+  const gCounter = document.getElementById("galleryCounter");
+  const gThumbs = document.querySelectorAll("#galleryThumbs .gallery-thumb");
+  const gPrev = document.getElementById("galleryPrevBtn");
+  const gNext = document.getElementById("galleryNextBtn");
+  const gZoom = document.getElementById("galleryZoomBtn");
+  const lbModal = document.getElementById("lightboxModal");
+  const lbImg = document.getElementById("lightboxImg");
+  const lbCap = document.getElementById("lightboxCaption");
+  const lbClose = document.getElementById("lightboxClose");
+  const lbPrev = document.getElementById("lightboxPrev");
+  const lbNext = document.getElementById("lightboxNext");
+  let activeShot = 0;
+
+  function selectShot(index) {
+    activeShot = (index + GALLERY_SHOTS.length) % GALLERY_SHOTS.length;
+    const s = GALLERY_SHOTS[activeShot];
+    if (gImg) { gImg.src = s.src; gImg.alt = s.alt; }
+    if (gBadge) gBadge.textContent = s.badge;
+    if (gTitle) gTitle.textContent = s.title;
+    if (gDesc) gDesc.textContent = s.desc;
+    if (gCounter) gCounter.textContent = `${activeShot + 1} / ${GALLERY_SHOTS.length}`;
+    if (lbImg) { lbImg.src = s.src; lbImg.alt = s.alt; }
+    if (lbCap) lbCap.textContent = `${s.title} — (${activeShot + 1}/${GALLERY_SHOTS.length})`;
+    gThumbs.forEach((btn, idx) => btn.classList.toggle("active", idx === activeShot));
+  }
+
+  function openLightbox() {
+    if (!lbModal) return;
+    selectShot(activeShot);
+    lbModal.classList.add("open");
+    lbModal.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeLightbox() {
+    if (!lbModal) return;
+    lbModal.classList.remove("open");
+    lbModal.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+  }
+
+  gThumbs.forEach((btn) => {
+    btn.addEventListener("click", () => selectShot(Number(btn.dataset.shot || 0)));
+  });
+  if (gPrev) gPrev.addEventListener("click", () => selectShot(activeShot - 1));
+  if (gNext) gNext.addEventListener("click", () => selectShot(activeShot + 1));
+  if (gImg) gImg.addEventListener("click", openLightbox);
+  if (gZoom) gZoom.addEventListener("click", openLightbox);
+  if (lbClose) lbClose.addEventListener("click", closeLightbox);
+  if (lbPrev) lbPrev.addEventListener("click", () => selectShot(activeShot - 1));
+  if (lbNext) lbNext.addEventListener("click", () => selectShot(activeShot + 1));
+  if (lbModal) {
+    lbModal.addEventListener("click", (e) => {
+      if (e.target === lbModal) closeLightbox();
+    });
+  }
+  document.addEventListener("keydown", (e) => {
+    if (!lbModal || !lbModal.classList.contains("open")) return;
+    if (e.key === "Escape") closeLightbox();
+    else if (e.key === "ArrowLeft") selectShot(activeShot - 1);
+    else if (e.key === "ArrowRight") selectShot(activeShot + 1);
+  });
+
   // 6. SSS Akordeon
   document.querySelectorAll(".faq-q").forEach((qBtn) => {
     qBtn.addEventListener("click", () => {
