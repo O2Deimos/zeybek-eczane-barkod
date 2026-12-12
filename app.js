@@ -5,7 +5,8 @@
 const SITE_CONFIG = {
   brandName: "ZEYBEK ECZANESİ",
   phoneDisplay: "0 (338) 213 59 21",
-  whatsappNumber: "903382135921", // Uluslararası format (başında + olmadan)
+  whatsappDisplay: "+90 505 708 89 16",
+  whatsappNumber: "905057088916", // Uluslararası format (başında + olmadan)
   version: "v2.14 Pro",
 };
 

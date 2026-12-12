@@ -1688,6 +1688,118 @@ select {
 }
 
 /* ==========================================================================
+   PROMO VIDEOS SHOWCASE (#videolar)
+   ========================================================================== */
+.video-showcase-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 0.85fr);
+  gap: 20px;
+  align-items: stretch;
+}
+
+.video-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-lg);
+}
+
+.video-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 18px;
+  background: var(--bg-card-2);
+  border-bottom: 1px solid var(--border);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.video-pill {
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 800;
+  background: rgba(34, 211, 238, 0.14);
+  border: 1px solid rgba(34, 211, 238, 0.35);
+  color: var(--cyan);
+  white-space: nowrap;
+}
+
+.video-pill.reels {
+  background: rgba(250, 204, 21, 0.14);
+  border-color: rgba(250, 204, 21, 0.38);
+  color: var(--yellow);
+}
+
+.video-frame-wrap {
+  background: #040710;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  flex: 1;
+}
+
+.video-frame-wrap.wide video {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  display: block;
+  object-fit: cover;
+  background: #040710;
+}
+
+.video-frame-wrap.vertical {
+  padding: 18px 16px;
+  background: radial-gradient(circle at 50% 30%, rgba(34, 211, 238, 0.12), #040710 72%);
+}
+
+.reels-phone-shell {
+  width: 100%;
+  max-width: 268px;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 2px solid rgba(34, 211, 238, 0.35);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.55);
+  background: #040710;
+}
+
+.reels-phone-shell video {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 9 / 16;
+  display: block;
+  object-fit: cover;
+  background: #040710;
+}
+
+.video-card-body {
+  padding: 16px 20px 18px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.video-card-body h3 {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 800;
+}
+
+.video-card-body p {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
+/* ==========================================================================
    CHANGELOG / SÜRÜM NOTLARI
    ========================================================================== */
 .changelog-grid {
@@ -1853,7 +1965,8 @@ select {
    ========================================================================== */
 @media (max-width: 1024px) {
   .hero-grid,
-  .studio-shell {
+  .studio-shell,
+  .video-showcase-grid {
     grid-template-columns: 1fr;
   }
 

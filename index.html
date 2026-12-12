@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=2.14.0">
+  <link rel="stylesheet" href="./styles.css?v=2.14.1">
 
   <script type="application/ld+json">
   {
@@ -52,10 +52,10 @@
 
       <nav class="nav-links" aria-label="Ana menü">
         <a href="#ozellikler">Özellikler</a>
-        <a href="#ekranlar">Ekran Görüntüleri</a>
+        <a href="#videolar">Videolar</a>
+        <a href="#ekranlar">Ekranlar</a>
         <a href="#studyo">Etiket Stüdyosu</a>
-        <a href="#kurulum">Nasıl Kullanılır?</a>
-        <a href="#yenilikler">Yenilikler</a>
+        <a href="#kurulum">Kurulum</a>
         <a href="#paketler">Paketler</a>
       </nav>
 
@@ -70,6 +70,7 @@
 
     <div id="mobileDrawer" class="mobile-drawer">
       <a href="#ozellikler">Özellikler</a>
+      <a href="#videolar">Tanıtım Videoları</a>
       <a href="#ekranlar">Ekran Görüntüleri</a>
       <a href="#studyo">Canlı Etiket Stüdyosu</a>
       <a href="#kurulum">Nasıl Yüklenir &amp; Kullanılır?</a>
@@ -345,6 +346,69 @@
             <span>Büyük Punto Yaşlı Modu</span>
           </div>
         </article>
+      <!-- ======================================================================
+           PROMO VIDEOS SHOWCASE
+           ====================================================================== -->
+      </div>
+    </div>
+  </section>
+
+  <section id="videolar" class="section section-alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="badge-pill">🎬 SESLİ TANITIM VİDEOLARI (v2.14 PRO)</div>
+        <h2>Programı 1 Dakikada Sesli Tanıtımla İzleyin</h2>
+        <p>Medula canlı okuyucu, 60×40mm termal baskı, barkodsuz poşet fişi, cezaevi Excel baskı, sürücüsüz ağ yazıcısı ve şifreli <code>.zdb</code> veritabanını hem geniş ekran hem mobil formatta izleyin.</p>
+      </div>
+
+      <div class="video-showcase-grid">
+        <article class="video-card reveal">
+          <div class="video-card-head">
+            <span class="mono">🎬 ANA TANITIM VİDEOSU // 16:9 FULL HD</span>
+            <span class="video-pill">TÜRKÇE SESLİ</span>
+          </div>
+          <div class="video-frame-wrap wide">
+            <video
+              id="promoVideoMain"
+              controls
+              playsinline
+              preload="metadata"
+              poster="./video-tanitim-kapak.jpg"
+            >
+              <source src="./tanitim-v2.14.mp4" type="video/mp4">
+              Tarayıcınız HTML5 video oynatmayı desteklemiyor.
+            </video>
+          </div>
+          <div class="video-card-body">
+            <h3>Zeybek Eczane İlaç Barkod v2.14 Pro — Genel Tanıtım</h3>
+            <p>Botanik EOS &amp; Medula'dan tek tıkla 60×40mm termal etiket, 80px kompakt HUD, etkileşim &amp; çapraz satış, Poşet Fişi (F9), Cezaevi Excel (F10), sürücüsüz ağ yazıcısı ve şifreli <code>.zdb</code> veritabanı özeti.</p>
+          </div>
+        </article>
+
+        <article class="video-card reveal">
+          <div class="video-card-head">
+            <span class="mono">📱 KISA REELS // 9:16 DİKEY</span>
+            <span class="video-pill reels">MOBİL &amp; WHATSAPP</span>
+          </div>
+          <div class="video-frame-wrap vertical">
+            <div class="reels-phone-shell">
+              <video
+                id="promoVideoReels"
+                controls
+                playsinline
+                preload="metadata"
+                poster="./video-reels-kapak.jpg"
+              >
+                <source src="./reels-v2.14.mp4" type="video/mp4">
+                Tarayıcınız HTML5 video oynatmayı desteklemiyor.
+              </video>
+            </div>
+          </div>
+          <div class="video-card-body">
+            <h3>30 Saniyede Hızlı Özet (Dikey Format)</h3>
+            <p>WhatsApp ve mobil ekranlar için hazırlanan dikey özet: <code>&lt;100ms</code> sessiz baskı, Poşet/Cezaevi modülleri ve 3 dakikada uzaktan kurulum.</p>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -352,7 +416,7 @@
   <!-- ======================================================================
        REAL APPLICATION SCREENSHOTS GALLERY + LIGHTBOX
        ====================================================================== -->
-  <section id="ekranlar" class="section section-alt">
+  <section id="ekranlar" class="section">
     <div class="container">
       <div class="section-head reveal">
         <div class="badge-pill">🖥️ GERÇEK UYGULAMA EKRANLARI (v2.14 PRO)</div>
@@ -421,7 +485,7 @@
   <!-- ======================================================================
        INTERACTIVE 60x40MM LABEL STUDIO
        ====================================================================== -->
-  <section id="studyo" class="section">
+  <section id="studyo" class="section section-alt">
     <div class="container">
       <div class="section-head reveal">
         <div class="badge-pill">🧪 CANLI DENEYİM</div>
@@ -1028,10 +1092,11 @@
     <div class="container footer-grid">
       <div>
         <strong style="color: var(--text);">⚡ Zeybek Eczane İlaç Barkod &amp; Medula OS v2.14 Pro</strong><br>
-        <span>Sistem Mimarı: Uzm. Dyt. Abdullah AKBULUT • İletişim / WhatsApp: 0 (338) 213 59 21</span>
+        <span>Sistem Mimarı: Uzm. Dyt. Abdullah AKBULUT • WhatsApp Destek: +90 505 708 89 16</span>
       </div>
       <div class="footer-links">
         <a href="#ozellikler">Özellikler</a>
+        <a href="#videolar">Videolar</a>
         <a href="#ekranlar">Ekran Görüntüleri</a>
         <a href="#studyo">Etiket Stüdyosu</a>
         <a href="#kurulum">Nasıl Kullanılır?</a>
@@ -1054,6 +1119,6 @@
     <button id="lightboxNext" type="button" class="gallery-arrow next" aria-label="Sonraki">›</button>
   </div>
 
-  <script src="./app.js?v=2.14.0"></script>
+  <script src="./app.js?v=2.14.1"></script>
 </body>
 </html>
