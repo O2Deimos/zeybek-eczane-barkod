@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Zeybek Eczane İlaç Barkod & Medula OS (v2.20 Pro) — İnteraktif Modüller
+   Zeybek Eczane İlaç Barkod & Medula OS (v2.21 Pro) — İnteraktif Modüller
    ========================================================================== */
 
 const SITE_CONFIG = {
@@ -7,7 +7,7 @@ const SITE_CONFIG = {
   phoneDisplay: "0 (338) 213 59 21",
   whatsappDisplay: "+90 505 708 89 16",
   whatsappNumber: "905057088916", // Uluslararası format (başında + olmadan)
-  version: "v2.20 Pro",
+  version: "v2.21 Pro",
 };
 
 function whatsappUrl(mesaj) {
@@ -463,24 +463,24 @@ document.addEventListener("DOMContentLoaded", () => {
   const GALLERY_SHOTS = [
     {
       src: "./ekran-recete.jpg",
-      badge: "ZEYBEK ECZANE İLAÇ BARKOD // v2.20 PRO — ANA REÇETE EKRANI",
+      badge: "ZEYBEK ECZANE İLAÇ BARKOD // v2.21 PRO — ANA REÇETE EKRANI",
       title: "Ana Reçete, Elden Satış Hızlı Doz & Kompakt HUD",
       desc: "Sol menüden tek tıkla tüm etiket türlerine geçiş, sağda canlı 60×40mm sarı termal önizleme, altta elden satış hızlı doz şeridi ve ekranı kaplamayan 80px kompakt yüzen HUD widget.",
-      alt: "Zeybek Eczane İlaç Barkod v2.20 Pro Ana Reçete Ekranı ve Kompakt HUD",
+      alt: "Zeybek Eczane İlaç Barkod v2.21 Pro Ana Reçete Ekranı ve Kompakt HUD",
     },
     {
       src: "./ekran-cezaevi.jpg",
-      badge: "ZEYBEK ECZANE İLAÇ BARKOD // v2.20 PRO — CEZAEVİ ETİKETİ (F10)",
+      badge: "ZEYBEK ECZANE İLAÇ BARKOD // v2.21 PRO — CEZAEVİ ETİKETİ (F10)",
       title: "Cezaevi Hasta İlaç Etiketi & Toplu Yazdırma Merkezi (F10)",
       desc: "Kurum adı, koğuş/blok, kopya adedi, canlı 60×40mm cezaevi etiketi önizlemesi, görünür toplu yazdırma tablosu ve harici eklentisiz .xlsx / .csv toplu hasta yükleme.",
-      alt: "Zeybek Eczane İlaç Barkod v2.20 Pro Cezaevi Etiketi ve Excel Toplu Baskı Ekranı",
+      alt: "Zeybek Eczane İlaç Barkod v2.21 Pro Cezaevi Etiketi ve Excel Toplu Baskı Ekranı",
     },
     {
       src: "./ekran-poset.jpg",
-      badge: "ZEYBEK ECZANE İLAÇ BARKOD // v2.20 PRO — POŞET / TUTAR FİŞİ (F9)",
+      badge: "ZEYBEK ECZANE İLAÇ BARKOD // v2.21 PRO — POŞET / TUTAR FİŞİ (F9)",
       title: "Barkodsuz Hasta Poşet / Tutar Fişi Penceresi (F9)",
       desc: "İlaç barkodu okutmadan sadece Hasta Adı + Ödenecek Tutar ile sade veya Medula katılım payı dökümlü (Muayene / Reçete / İlaç / Fiyat Farkı) 60×40mm poşet etiketi basar.",
-      alt: "Zeybek Eczane İlaç Barkod v2.20 Pro Barkodsuz Poşet ve Tutar Fişi Penceresi",
+      alt: "Zeybek Eczane İlaç Barkod v2.21 Pro Barkodsuz Poşet ve Tutar Fişi Penceresi",
     },
   ];
 
